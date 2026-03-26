@@ -1,0 +1,20 @@
+[general]
+name=GeoSpreadsheet
+qgisMinimumVersion=3.44
+description=Create QGIS layers from spreadsheet files (*.ods, *.xls, *.xlsx)
+about=GeoSpreadsheet lets you load spreadsheet files (*.ods, *.xls, *.xlsx) into QGIS as vector layers. It adds an entry in the Layer > Add Layer menu and a toolbar button that open the same dialog. The plugin can use the first row as header, skip rows, and optionally create geometry from X/Y fields. When accepted, it creates a GDAL VRT file next to the source spreadsheet and loads it into QGIS through OGR. If an existing VRT is found, the dialog reuses its saved settings. No additional dependencies are required.
+version=1.0.0
+author=Carlos Martín Navarro
+email=carlosmartinnavarro.0@gmail.com
+
+changelog=1.0.0 - First public GeoSpreadsheet release based on a maintained fork of SpreadsheetLayers, updated for QGIS 3.44 and Python 3.12.
+
+tags=spreadsheet, ods, xls, xlsx, excel, calc
+category=Vector
+homepage=https://github.com/CarlosMartinNavarro/GeoSpreadsheet.git
+tracker=https://github.com/CarlosMartinNavarro/GeoSpreadsheet.git
+/issues
+repository=https://github.com/CarlosMartinNavarro/GeoSpreadsheet.git
+icon=resources/icon/GeoSpreadsheet.png
+experimental=False
+deprecated=False
